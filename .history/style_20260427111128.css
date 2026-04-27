@@ -1,0 +1,107 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+
+body {
+  background: #f4f4f4;
+}
+
+
+.header {
+  width: 100%;
+}
+
+.header img {
+  width: 100%;
+  height: 720px;
+  object-fit: cover;
+  display: block;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: flex-end; 
+  gap: 25px;
+  background: #cfcfcf;
+  padding: 12px 30px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.navbar a:hover {
+  color: #000;
+}
+
+/* CONTAINER */
+.container {
+  display: flex;
+  gap: 25px;
+  padding: 30px;
+}
+
+/* BIODATA */
+.biodata {
+  flex: 1;
+  background: #7faeb5;
+  padding: 20px;
+  border-radius: 8px;
+  color: #000;
+}
+
+.biodata img {
+  width: 120px;
+  border-radius: 6px;
+  margin: 10px 0;
+}
+
+.biodata h3 {
+  margin-bottom: 10px;
+}
+
+/* PENGALAMAN */
+.pengalaman {
+  flex: 2;
+  background: #e9e9e9;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.pengalaman h3 {
+  margin-bottom: 10px;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+th {
+  background: #7faeb5;
+  color: white;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+
+/* FOOTER */
+footer {
+  background: #999;
+  text-align: center;
+  padding: 12px;
+  margin-top: 20px;
+}

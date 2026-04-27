@@ -1,0 +1,84 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #4f8aa3;
+  color: white;
+  padding: 20px;
+}
+
+.header-left img {
+  width: 400px;
+  max-width: 100%;
+}
+
+.header-right h1 {
+  font-size: 28px;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: flex-start;
+  gap: 20px;
+  background: #ddd;
+  padding: 10px 20px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: blue;
+  font-size: 14px;
+}
+
+/* MAIN LAYOUT */
+.container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* BIODATA */
+.biodata {
+  flex: 1;
+  background: #7faeb5;
+  padding: 20px;
+}
+
+.biodata img {
+  width: 120px;
+  margin: 10px 0;
+}
+
+/* PENGALAMAN */
+.pengalaman {
+  flex: 2;
+  background: #eee;
+  padding: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #999;
+  padding: 10px;
+  text-align: left;
+}
+
+/* FOOTER */
+footer {
+  background: #999;
+  text-align: center;
+  padding: 10px;
+}
